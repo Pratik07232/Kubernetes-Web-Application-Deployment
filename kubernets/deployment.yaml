@@ -18,8 +18,8 @@ spec:
 
     spec:
      containers:
-      -name : nginx-container
-      image:  pratik78124/Kubernets-web:v1
-      ports:
-      - containersPort: 80
+     - name: nginx-container
+       image:  pratik78124/Kubernets-web:v1
+       ports:
+          - containersPort: 80
   
