@@ -6,20 +6,19 @@ metadata:
 
 spec:
   replicas: 3
-    
+
   selector:
     matchLabels:
-    app: nginx
+      app: nginx
 
   template:
     metadata:
-    labels: 
-    app: nginx
+      labels:
+        app: nginx
 
     spec:
-     containers:
-     - name: nginx-container
-       image:  pratik78124/Kubernetes-web:v1
-       ports:
-          - containersPort: 80
-  
+      containers:
+        - name: nginx-container
+          image: pratik78124/kubernetes-web:v1
+          ports:
+            - containerPort: 80
