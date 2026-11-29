@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+
+Metadata:
+  name: nginx-Deployment
+
+spec:
+  replicas: 3
+    
+  selector:
+    matchLabels:
+    app: nginx
+
+  template:
+    Metadata:
+    labels: 
+    app: nginx
+
+    spec:
+     containers:
+      -name : nginx-container
+      image:  YOUR_DOCKERHUB_USERNAME/Kubernetes-web:v1
+      ports:
+      - containersPort: 80
+  
