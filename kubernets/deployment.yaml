@@ -1,8 +1,8 @@
 apiVersion: apps/v1
 kind: Deployment
 
-Metadata:
-  name: nginx-Deployment
+metadata:
+  name: nginx-deployment
 
 spec:
   replicas: 3
@@ -12,7 +12,7 @@ spec:
     app: nginx
 
   template:
-    Metadata:
+    metadata:
     labels: 
     app: nginx
 
